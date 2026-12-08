@@ -12,7 +12,7 @@ export default function Home() {
                         </div>
                         
                         <div className="p-8 text-white text-2xl md:text-3xl lg:text-4xl">
-                            <p className="mt-2">Hi there! I&apos;m Mohammed Aminoor Rahman, a Software Developer studying at Seneca Polytechnic.</p>
+                            <p className="mt-2">Hi there! I&apos;m Mohammed Aminoor Rahman, a Software Developer Graduate from Seneca Polytechnic.</p>
                             <p className="mt-2">Welcome to my website!</p>
                             <p className="mt-2">Explore more by scrolling down for insights about me.</p>
                         </div>
